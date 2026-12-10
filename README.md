@@ -1,6 +1,11 @@
-# 디렉토리 구조는 본 코드블럭을 참고하여 작성합니다.
-# README파일에 작성할 땐 bash코드펜스에 넣어야 구조를 볼 수 있습니다 :)
-AIFFEL_Quest_LLM
+# AIFFEL_QUEST_LLM
+
+아이펠 On-Premise LLM 엔지니어 과정에서 수행한 퀘스트를 모아둔 레포지토리입니다.
+
+## 📁 Repository Structure
+
+```bash
+AIFFEL_QUEST_LLM
 ├── DL                  # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트
 │   └── DL01
 │       └── README.md
@@ -22,5 +27,6 @@ AIFFEL_Quest_LLM
 │   │   └── README.md
 │   └── LLM03
 │       └── README.md
-└── Python                 # 파이썬 모듈의 퀘스트
+└── Python              # 파이썬 모듈의 퀘스트
     └── README.md
+```
